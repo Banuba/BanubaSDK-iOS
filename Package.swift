@@ -3,8 +3,8 @@
 import PackageDescription
 
 let faceARversionRange: Range<Version> = "1.17.0-beta.0"..<"1.17.99"
-let banubaUtilsVersion: Version = "1.55.3"
-let banubaCoreVersion: Version = "1.55.3"
+let banubaUtilsVersion: Version = "0.55.3-appetize.0"
+let banubaCoreVersion: Version = "0.55.3-appetize.0"
 
 let package = Package(
   name: "BanubaSdk",
@@ -34,8 +34,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "BanubaSdk",
-      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaSDK/1.55.3/BanubaSdk-1.55.3.xcframework.zip",
-      checksum: "6b724ca1e72e6755a0ae64024e8b842d13db95751df90bedda8a189025255395"
+      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaSDK/0.55.3-appetize.0/BanubaSdk-0.55.3-appetize.0.xcframework.zip",
+      checksum: "c413f5d6272c6114fd31c8fac3d441db9945b6034603a5dd07e957b7ff51fd7a"
     ),
     .target(
       name: "BanubaSdkTarget",
